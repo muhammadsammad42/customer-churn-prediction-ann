@@ -37,6 +37,12 @@ A Streamlit web application that predicts the probability of customer churn usin
    streamlit run app.py
    ```
 
+## Live Deployment
+
+The app is live on Streamlit Cloud:
+
+https://customer-churn-predictor-ann.streamlit.app/
+
 ## Deploy on Streamlit Cloud
 
 1. Push this project to GitHub.
